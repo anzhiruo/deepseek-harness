@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
+# side as of the last confirmed-consistent state. Both languages carry equal authority;
+# after editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cookbook/fork-master-sync.md
+fork-master-sync.md: 899d31cea183f1815d2ac0617e0094b2a0b48c1d
+fork-master-sync.zh.md: d2a71c2efb8bbc8b387307f0b39340da4bce363d
